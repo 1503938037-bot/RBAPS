@@ -19,9 +19,7 @@ traces, aggregate summaries, paper tables, and integrity records for the formal
 
 The target manifest and search parameters are in `config/`. The algorithm
 implementations are in `src/`; predictor and structure adapters are in
-`scripts/`. The six method-specific raw result directories are under
-`results/raw/`. Aggregate summaries, convergence data, and paper-ready tables
-are under `results/aggregate/` and `results/paper_results/`.
+`scripts/`. 
 
 The Tm conformal quantity and the nativeness threshold are final audit
 quantities. They are not used to rank search actions.
