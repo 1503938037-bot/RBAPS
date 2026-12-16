@@ -1,4 +1,4 @@
-# RBAPS formal release package
+# RBAPS 
 
 This package contains the reproducible code, fixed target manifest, raw search
 traces, aggregate summaries, paper tables, and integrity records for the formal
