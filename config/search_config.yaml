@@ -1,0 +1,19 @@
+protocol: RBAPS-formal
+query_budget: 140
+population_size: 6
+n_rounds: 4
+max_depth: 2
+interface_budget: 0.35
+nat_tolerance: 0.01
+tm_drop_tolerance: 0.25
+exploration_beta: 0.50
+min_region_quota: 2
+random_seed: 20261112
+sequence_length: 113
+regions:
+  H_CDR1: [25, 26, 27, 28, 29, 30, 31]
+  H_CDR2: [51, 52, 53, 54, 55]
+  H_CDR3: [94, 95, 96, 97, 98, 99, 100, 101]
+q_tm_final_audit: 8.80
+q_tm_used_in_search: false
+nativeness_threshold: 0.54017
